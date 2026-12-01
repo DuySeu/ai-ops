@@ -1,0 +1,16 @@
+# Log collector for one Fly organization; replace <org> with the org slug.
+# Not deployed yet (see README.md). Secrets, set with `fly secrets set`:
+#   ORG              org slug, the NATS user
+#   ACCESS_TOKEN     fly tokens create readonly, the NATS password
+#   AIOPS_INGEST_URL https URL of the ai-ops api, without a trailing slash
+#   INGEST_TOKEN     this collector's token, one of INGEST_TOKENS on the ai-ops side
+app = "ai-ops-collector-<org>"
+primary_region = "sin"
+
+[build]
+  dockerfile = "Dockerfile"
+
+# Vector only talks out (NATS in, HTTPS out), so no services or public ports
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"

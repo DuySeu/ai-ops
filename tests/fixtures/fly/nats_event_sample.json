@@ -1,0 +1,34 @@
+[
+  {
+    "event": {"provider": "app"},
+    "fly": {"app": {"instance": "080d700f256418", "name": "ai-trip-api"}, "region": "sin"},
+    "host": "0000",
+    "log": {"level": "info"},
+    "message": "11:19:18 | src/guardrail/pipeline.py | WARNING | guard travel_only failed: QuotaExhausted | request_id=abc5b11d94ea458bb4e6674d995c292f",
+    "timestamp": "2026-11-30T11:19:18.771811512Z"
+  },
+  {
+    "event": {"provider": "app"},
+    "fly": {"app": {"instance": "e820794ce74518", "name": "ai-trip-api"}, "region": "sin"},
+    "host": "0000",
+    "log": {"level": "info"},
+    "message": "\u001b[32m INFO\u001b[0m Main child exited normally with code: 1",
+    "timestamp": "2026-11-30T10:53:42.302014577Z"
+  },
+  {
+    "event": {"provider": "runner"},
+    "fly": {"app": {"instance": "e820794ce74518", "name": "ai-trip-api"}, "region": "sin"},
+    "host": "0000",
+    "log": {"level": "info"},
+    "message": "machine restart policy set to 'no', not restarting",
+    "timestamp": "2026-11-30T10:53:42.885103022Z"
+  },
+  {
+    "event": {"provider": "health"},
+    "fly": {"app": {"instance": "080d700f256418", "name": "ai-trip-api"}, "region": "sin"},
+    "host": "0000",
+    "log": {"level": "error"},
+    "message": "Health check 'servicecheck-00-http-8000' on port 8000 has failed. Your app is not responding properly. Services exposed on ports [80, 443] will have intermittent failures until the health check passes.",
+    "timestamp": "2026-11-30T12:21:46.335181290Z"
+  }
+]

@@ -1,0 +1,46 @@
+# Shared by api and worker: one image, secrets from .env, the database on the compose network
+x-app: &app
+  build: .
+  env_file: .env
+  environment:
+    # Overrides the localhost URL in .env, which only works from the host
+    DATABASE_URL: postgresql://${AIOPS_DB_USER}:${AIOPS_DB_PASSWORD}@db:5432/${AIOPS_DB_NAME}
+  depends_on:
+    db:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  # Local Postgres, configured from the AIOPS_DB_* values in .env
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: ${AIOPS_DB_USER:?set AIOPS_DB_USER in .env}
+      POSTGRES_PASSWORD: ${AIOPS_DB_PASSWORD:?set AIOPS_DB_PASSWORD in .env}
+      POSTGRES_DB: ${AIOPS_DB_NAME:?set AIOPS_DB_NAME in .env}
+    # Loopback only, on IPv4 and IPv6: "localhost" tries ::1 first on Windows
+    ports:
+      - "127.0.0.1:${AIOPS_DB_PORT:-15433}:5432"
+      - "[::1]:${AIOPS_DB_PORT:-15433}:5432"
+    volumes:
+      - aiops-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  # HTTP API (health, readiness, push ingest) on localhost:8100
+  api:
+    <<: *app
+    command: sh -c "python scripts/migrate.py && exec uvicorn aiops.api.main:app_factory --factory --host 0.0.0.0 --port 8000"
+    ports:
+      - "127.0.0.1:8100:8000"
+
+  # Pull sources, health probes, alert dispatcher and maintenance loops
+  worker:
+    <<: *app
+    command: sh -c "python scripts/migrate.py && exec python -m aiops.workers.main"
+
+volumes:
+  aiops-db-data:

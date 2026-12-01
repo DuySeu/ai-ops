@@ -1,0 +1,2107 @@
+{
+  "data": [
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036014599463182",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:34.599463182Z",
+        "message": "Pulling container image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036018621614114",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:38.621614114Z",
+        "message": "Successfully prepared image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371 (4.012610098s)",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036019433041181",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:39.433041181Z",
+        "message": "Configuring firecracker",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036019927234775",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:39.927234775Z",
+        "message": "2026-11-30T10:53:39.927200803 [01M8P1DCAR0XBHWK220NDCFQ6P:main] Running Firecracker v1.17.0",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036019927393483",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:39.927393483Z",
+        "message": "2026-11-30T10:53:39.927366602 [01M8P1DCAR0XBHWK220NDCFQ6P:main] Listening on API socket (\"/fc.sock\").",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036020195978452",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:40.195978452Z",
+        "message": "\u001b[32m INFO\u001b[0m Starting init (commit: 3480656)...",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036020263754658",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:40.263754658Z",
+        "message": "\u001b[33m WARN\u001b[0m could not enable checksum offload 0x15 on eth0: an unhandled error occurred: EOPNOTSUPP: Operation not supported on transport endpoint",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036020285803044",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:40.285803044Z",
+        "message": "\u001b[32m INFO\u001b[0m Preparing to run: `python scripts/migrate.py` as root",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036020288803133",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:40.288803133Z",
+        "message": "\u001b[32m INFO\u001b[0m [fly api proxy] listening at /.fly/api",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036020338804008",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:40.338804008Z",
+        "message": "Machine started in 488ms",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036020372170853",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:40.372170853Z",
+        "message": "2026/11/30 10:53:40 INFO SSH listening listen_address=[<ipv6>]:22",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022007792122",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.007792122Z",
+        "message": "Traceback (most recent call last):",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022007812283",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.007812283Z",
+        "message": "  File \"/app/scripts/migrate.py\", line 49, in <module>",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022007980642",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.007980642Z",
+        "message": "    with psycopg.connect(db.conninfo(), autocommit=True) as connection:",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022007981302",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.007981302Z",
+        "message": "         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022007981712",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.007981712Z",
+        "message": "  File \"/opt/venv/lib/python3.12/site-packages/psycopg/connection.py\", line 126, in connect",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022008121849",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.008121849Z",
+        "message": "    raise last_ex.with_traceback(None)",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022008125099",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.008125099Z",
+        "message": "psycopg.OperationalError: connection failed: connection to server at \"<ipv6>\", port 5432 failed: FATAL:  password authentication failed for user \"postgres\"",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022299770858",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.299770858Z",
+        "message": "\u001b[32m INFO\u001b[0m Main child exited normally with code: 1",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022323720015",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.323720015Z",
+        "message": "\u001b[32m INFO\u001b[0m Starting clean up.",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022339361463",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.339361463Z",
+        "message": "[    2.345049] reboot: Restarting system",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036022510646824",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:53:42.510646824Z",
+        "message": "machine restart policy set to 'no', not restarting",
+        "level": "info",
+        "instance": "e820794ce74518",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "e820794ce74518",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036392845694917",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:52.845694917Z",
+        "message": "Pulling container image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036392846431016",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:52.846431016Z",
+        "message": "Container image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371 already prepared",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036393676470175",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:53.676470175Z",
+        "message": "Configuring firecracker",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036394023128223",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:54.023128223Z",
+        "message": "2026-11-30T10:59:54.023060420 [01M8P1RXRTF0TN3Q1SK3ZDSBJV:main] Running Firecracker v1.17.0",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036394023511134",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:54.023511134Z",
+        "message": "2026-11-30T10:59:54.023258260 [01M8P1RXRTF0TN3Q1SK3ZDSBJV:main] Listening on API socket (\"/fc.sock\").",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036394293413072",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:54.293413072Z",
+        "message": "\u001b[32m INFO\u001b[0m Starting init (commit: 3480656)...",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036394356409734",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:54.356409734Z",
+        "message": "\u001b[33m WARN\u001b[0m could not enable checksum offload 0x15 on eth0: an unhandled error occurred: EOPNOTSUPP: Operation not supported on transport endpoint",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036394365968520",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:54.36596852Z",
+        "message": "\u001b[32m INFO\u001b[0m Preparing to run: `python scripts/migrate.py` as root",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036394367306971",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:54.367306971Z",
+        "message": "\u001b[32m INFO\u001b[0m [fly api proxy] listening at /.fly/api",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036394383863756",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:54.383863756Z",
+        "message": "Machine started in 472ms",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036394437569507",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:54.437569507Z",
+        "message": "2026/11/30 10:59:54 INFO SSH listening listen_address=[<ipv6>]:22",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036396157171465",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:56.157171465Z",
+        "message": "applied migration 0001_init",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036396165677275",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:56.165677275Z",
+        "message": "applied migration 0002_rename_llm_call_purposes",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036396173240845",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:56.173240845Z",
+        "message": "applied migration 0003_research_tips_kind",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036396175237740",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:56.17523774Z",
+        "message": "3 migration(s) applied",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036396377261447",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:56.377261447Z",
+        "message": "\u001b[32m INFO\u001b[0m Main child exited normally with code: 0",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036396397424814",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:56.397424814Z",
+        "message": "\u001b[32m INFO\u001b[0m Starting clean up.",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036396406289563",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:56.406289563Z",
+        "message": "[    2.311192] reboot: Restarting system",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036396660489590",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:56.66048959Z",
+        "message": "machine restart policy set to 'no', not restarting",
+        "level": "info",
+        "instance": "48ee745ad745d8",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "48ee745ad745d8",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036398821984934",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T10:59:58.821984934Z",
+        "message": "Pulling container image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036402946951397",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:02.946951397Z",
+        "message": "Successfully prepared image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371 (4.120494534s)",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036403701099743",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:03.701099743Z",
+        "message": "Configuring firecracker",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036403869189102",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:03.869189102Z",
+        "message": "2026-11-30T11:00:03.869112905 [01M8P1S3HN7NK8B2CMVKBSZYFV:main] Running Firecracker v1.17.0",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036403869356207",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:03.869356207Z",
+        "message": "2026-11-30T11:00:03.869335698 [01M8P1S3HN7NK8B2CMVKBSZYFV:main] Listening on API socket (\"/fc.sock\").",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036404273739632",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:04.273739632Z",
+        "message": "\u001b[32m INFO\u001b[0m Starting init (commit: 3480656)...",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036404333535124",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:04.333535124Z",
+        "message": "\u001b[33m WARN\u001b[0m could not enable checksum offload 0x15 on eth0: an unhandled error occurred: EOPNOTSUPP: Operation not supported on transport endpoint",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036404344685233",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:04.344685233Z",
+        "message": "\u001b[32m INFO\u001b[0m Preparing to run: `uvicorn api.main:app_factory --factory --host 0.0.0.0 --port 8000` as root",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036404354032809",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:04.354032809Z",
+        "message": "\u001b[32m INFO\u001b[0m [fly api proxy] listening at /.fly/api",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036404381519206",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:04.381519206Z",
+        "message": "Machine created and started in 5.57s",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036404503749116",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:04.503749116Z",
+        "message": "2026/11/30 11:00:04 INFO SSH listening listen_address=[<ipv6>]:22",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036404567742000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:04.567742Z",
+        "message": "Health check 'servicecheck-00-http-8000' on port 8000 is in a 'warning' state. Your app may not be responding properly. Services exposed on ports [80, 443] may have intermittent failures until the health check passes.",
+        "level": "warn",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "health"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036405176380000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:05.17638Z",
+        "message": "Health check 'servicecheck-00-http-8000' on port 8000 has failed. Your app is not responding properly. Services exposed on ports [80, 443] will have intermittent failures until the health check passes.",
+        "level": "error",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "health"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036408798051138",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:08.798051138Z",
+        "message": "11:00:08 | uvicorn.error | INFO | Started server process [594]",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036408798187984",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:08.798187984Z",
+        "message": "11:00:08 | uvicorn.error | INFO | Waiting for application startup.",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036408801103532",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:08.801103532Z",
+        "message": "11:00:08 | uvicorn.error | INFO | Application startup complete.",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036408801861569",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:08.801861569Z",
+        "message": "11:00:08 | uvicorn.error | INFO | Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036408912601559",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:08.912601559Z",
+        "message": "11:00:08 | uvicorn.access | INFO | <ipv4>:45856 - \"GET /health HTTP/1.1\" 200 | request_id=17ff645d181240ec80e9a10dbe1364bf",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036409401971000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:09.401971Z",
+        "message": "Health check 'servicecheck-00-http-8000' on port 8000 is now passing.",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "health"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036411819410408",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:11.819410408Z",
+        "message": "Pulling container image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036416567948014",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:16.567948014Z",
+        "message": "Successfully prepared image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371 (4.743333764s)",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036417528104867",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:17.528104867Z",
+        "message": "Configuring firecracker",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036417707343144",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:17.707343144Z",
+        "message": "2026-11-30T11:00:17.707300414 [01M8P1SG76HR5XH4X2B8MK2AS7:main] Running Firecracker v1.17.0",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036417707581359",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:17.707581359Z",
+        "message": "2026-11-30T11:00:17.707563298 [01M8P1SG76HR5XH4X2B8MK2AS7:main] Listening on API socket (\"/fc.sock\").",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036418123537816",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:18.123537816Z",
+        "message": "\u001b[32m INFO\u001b[0m Starting init (commit: 3480656)...",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036418188127373",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:18.188127373Z",
+        "message": "\u001b[33m WARN\u001b[0m could not enable checksum offload 0x15 on eth0: an unhandled error occurred: EOPNOTSUPP: Operation not supported on transport endpoint",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036418200430498",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:18.200430498Z",
+        "message": "\u001b[32m INFO\u001b[0m Preparing to run: `uvicorn api.main:app_factory --factory --host 0.0.0.0 --port 8000` as root",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036418211323648",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:18.211323648Z",
+        "message": "\u001b[32m INFO\u001b[0m [fly api proxy] listening at /.fly/api",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036418230769657",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:18.230769657Z",
+        "message": "Machine created and started in 6.435s",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036418255267000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:18.255267Z",
+        "message": "Health check 'servicecheck-00-http-8000' on port 8000 is in a 'warning' state. Your app may not be responding properly. Services exposed on ports [80, 443] may have intermittent failures until the health check passes.",
+        "level": "warn",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "health"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036418355153038",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:18.355153038Z",
+        "message": "2026/11/30 11:00:18 INFO SSH listening listen_address=[<ipv6>]:22",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036419474338000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:19.474338Z",
+        "message": "Health check 'servicecheck-00-http-8000' on port 8000 has failed. Your app is not responding properly. Services exposed on ports [80, 443] will have intermittent failures until the health check passes.",
+        "level": "error",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "health"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036422906387011",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:22.906387011Z",
+        "message": "11:00:22 | uvicorn.error | INFO | Started server process [594]",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036422906603924",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:22.906603924Z",
+        "message": "11:00:22 | uvicorn.error | INFO | Waiting for application startup.",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036422910430911",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:22.910430911Z",
+        "message": "11:00:22 | uvicorn.error | INFO | Application startup complete.",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036422911209515",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:22.911209515Z",
+        "message": "11:00:22 | uvicorn.error | INFO | Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036423036931388",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:23.036931388Z",
+        "message": "11:00:23 | uvicorn.access | INFO | <ipv4>:35294 - \"GET /health HTTP/1.1\" 200 | request_id=58473736b4b7432bbce55777e84256cd",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036423113122000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:23.113122Z",
+        "message": "Health check 'servicecheck-00-http-8000' on port 8000 is now passing.",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "health"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036423917320005",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:23.917320005Z",
+        "message": "11:00:23 | uvicorn.access | INFO | <ipv4>:58384 - \"GET /health HTTP/1.1\" 200 | request_id=7e0a2e4e47a0488fb3e4c7d4925e6fc9",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036425237607704",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:25.237607704Z",
+        "message": "Pulling container image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036429683481907",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:29.683481907Z",
+        "message": "Successfully prepared image registry.fly.io/ai-trip-api@sha256:65d9b80e565484157d01092cb074b944d0c1d17ec8e2006a4e8cf899063ec371 (4.441092231s)",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036430439947896",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:30.439947896Z",
+        "message": "Configuring firecracker",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036430611001170",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:30.61100117Z",
+        "message": "2026-11-30T11:00:30.610946561 [01M8P1SXBF83B0Q485FPQVXKG1:main] Running Firecracker v1.17.0",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036430611205274",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:30.611205274Z",
+        "message": "2026-11-30T11:00:30.611181905 [01M8P1SXBF83B0Q485FPQVXKG1:main] Listening on API socket (\"/fc.sock\").",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036431019795409",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:31.019795409Z",
+        "message": "\u001b[32m INFO\u001b[0m Starting init (commit: 3480656)...",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036431078929188",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:31.078929188Z",
+        "message": "\u001b[33m WARN\u001b[0m could not enable checksum offload 0x15 on eth0: an unhandled error occurred: EOPNOTSUPP: Operation not supported on transport endpoint",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036431089243663",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:31.089243663Z",
+        "message": "\u001b[32m INFO\u001b[0m Preparing to run: `python -m service.worker.worker` as root",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036431096764397",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:31.096764397Z",
+        "message": "\u001b[32m INFO\u001b[0m [fly api proxy] listening at /.fly/api",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036431109064104",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:31.109064104Z",
+        "message": "Machine created and started in 5.885s",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036431236518905",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:31.236518905Z",
+        "message": "2026/11/30 11:00:31 INFO SSH listening listen_address=[<ipv6>]:22",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036434303765740",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:34.30376574Z",
+        "message": "11:00:34 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-594 started",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036434312175542",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:34.312175542Z",
+        "message": "11:00:34 | src/service/worker/worker.py | INFO | cleanup deleted CleanupCounts(conversations=0, users=0, cache_rows=0)",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036438042252490",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:38.04225249Z",
+        "message": "11:00:38 | uvicorn.access | INFO | <ipv4>:58366 - \"GET /health HTTP/1.1\" 200 | request_id=a90b953e8e324184b1788a7e8044d0c3",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036438920691652",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:38.920691652Z",
+        "message": "11:00:38 | uvicorn.access | INFO | <ipv4>:50296 - \"GET /health HTTP/1.1\" 200 | request_id=5d2a7b2e4221429aa0910516d726d54c",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036453045824411",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:53.045824411Z",
+        "message": "11:00:53 | uvicorn.access | INFO | <ipv4>:55296 - \"GET /health HTTP/1.1\" 200 | request_id=7e8459da3c82435c9af1f9e221653e47",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036453925033349",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:00:53.925033349Z",
+        "message": "11:00:53 | uvicorn.access | INFO | <ipv4>:45194 - \"GET /health HTTP/1.1\" 200 | request_id=caf0791865ac427397c588a3cff6aa1e",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036468049562365",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:01:08.049562365Z",
+        "message": "11:01:08 | uvicorn.access | INFO | <ipv4>:51798 - \"GET /health HTTP/1.1\" 200 | request_id=44bf67a1b62f4feba73f9ee42bc516fe",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036468928482654",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:01:08.928482654Z",
+        "message": "11:01:08 | uvicorn.access | INFO | <ipv4>:56224 - \"GET /health HTTP/1.1\" 200 | request_id=18413009507d44639cb1568b5cbada57",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796036483053990462",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:01:23.053990462Z",
+        "message": "11:01:23 | uvicorn.access | INFO | <ipv4>:61912 - \"GET /health HTTP/1.1\" 200 | request_id=20a913b996514f19a5c00fe4f61ce506",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    }
+  ],
+  "meta": {
+    "next_token": "1796036483053990462"
+  }
+}

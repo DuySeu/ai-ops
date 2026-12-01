@@ -1,0 +1,2107 @@
+{
+  "data": [
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037466447912422",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:17:46.447912422Z",
+        "message": "11:17:46 | uvicorn.access | INFO | <ipv4>:49448 - \"GET /health HTTP/1.1\" 200 | request_id=1522dda6557e4e558f964a85e5e109e5",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037481451975987",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:01.451975987Z",
+        "message": "11:18:01 | uvicorn.access | INFO | <ipv4>:45746 - \"GET /health HTTP/1.1\" 200 | request_id=f980bc7358954cd4a054028507efea12",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037496456093190",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:16.45609319Z",
+        "message": "11:18:16 | uvicorn.access | INFO | <ipv4>:45866 - \"GET /health HTTP/1.1\" 200 | request_id=8a1df050e0e64a5aa2f3a55b24c3d782",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037511044063726",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:31.044063726Z",
+        "message": "11:18:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037511460415876",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:31.460415876Z",
+        "message": "11:18:31 | uvicorn.access | INFO | <ipv4>:47248 - \"GET /health HTTP/1.1\" 200 | request_id=4c3f5298b5d243909f34d648fc3fe2c6",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037526464958306",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:46.464958306Z",
+        "message": "11:18:46 | uvicorn.access | INFO | <ipv4>:39590 - \"GET /health HTTP/1.1\" 200 | request_id=39882981bca143e68997da8b51cd1779",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037531710505536",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:51.710505536Z",
+        "message": "\u001b[32m INFO\u001b[0m Sending signal SIGINT to main child process w/ PID 595",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037531768084206",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:51.768084206Z",
+        "message": "11:18:51 | uvicorn.error | INFO | Shutting down",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037531868798712",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:51.868798712Z",
+        "message": "11:18:51 | uvicorn.error | INFO | Waiting for application shutdown.",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037531869706703",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:51.869706703Z",
+        "message": "11:18:51 | uvicorn.error | INFO | Application shutdown complete.",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037531869880308",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:51.869880308Z",
+        "message": "11:18:51 | uvicorn.error | INFO | Finished server process [595]",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037532647090209",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:52.647090209Z",
+        "message": "\u001b[32m INFO\u001b[0m Main child exited normally with code: 0",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037532662624561",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:52.662624561Z",
+        "message": "\u001b[32m INFO\u001b[0m Starting clean up.",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037532664036146",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:18:52.664036146Z",
+        "message": "[  791.337299] reboot: Restarting system",
+        "level": "info",
+        "instance": "86552e0ae02758",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "86552e0ae02758",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037546388181000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:06.388181Z",
+        "message": "Starting machine",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "proxy"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037546588009111",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:06.588009111Z",
+        "message": "2026-11-30T11:19:06.587936590 [01M8P231J6ENS650EF7WHD44QC:main] Running Firecracker v1.17.0",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037546588230545",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:06.588230545Z",
+        "message": "2026-11-30T11:19:06.588206695 [01M8P231J6ENS650EF7WHD44QC:main] Listening on API socket (\"/fc.sock\").",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037546998264213",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:06.998264213Z",
+        "message": "\u001b[32m INFO\u001b[0m Starting init (commit: 3480656)...",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037547062667984",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:07.062667984Z",
+        "message": "\u001b[33m WARN\u001b[0m could not enable checksum offload 0x15 on eth0: an unhandled error occurred: EOPNOTSUPP: Operation not supported on transport endpoint",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037547076041606",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:07.076041606Z",
+        "message": "\u001b[32m INFO\u001b[0m Preparing to run: `uvicorn api.main:app_factory --factory --host 0.0.0.0 --port 8000` as root",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037547086422217",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:07.086422217Z",
+        "message": "\u001b[32m INFO\u001b[0m [fly api proxy] listening at /.fly/api",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037547106698710",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:07.10669871Z",
+        "message": "Machine started in 698ms",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "runner"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037547109253000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:07.109253Z",
+        "message": "machine started in 721.042931ms",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "proxy"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037547238368482",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:07.238368482Z",
+        "message": "2026/11/30 11:19:07 INFO SSH listening listen_address=[<ipv6>]:22",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037547448522000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:07.448522Z",
+        "message": "Health check 'servicecheck-00-http-8000' on port 8000 has failed. Your app is not responding properly. Services exposed on ports [80, 443] will have intermittent failures until the health check passes.",
+        "level": "error",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "health"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037551726653089",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:11.726653089Z",
+        "message": "11:19:11 | uvicorn.error | INFO | Started server process [594]",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037551726847092",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:11.726847092Z",
+        "message": "11:19:11 | uvicorn.error | INFO | Waiting for application startup.",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037551729810794",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:11.729810794Z",
+        "message": "11:19:11 | uvicorn.error | INFO | Application startup complete.",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037551730517196",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:11.730517196Z",
+        "message": "11:19:11 | uvicorn.error | INFO | Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037551874241067",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:11.874241067Z",
+        "message": "11:19:11 | uvicorn.access | INFO | <ipv4>:57024 - \"GET /health HTTP/1.1\" 200 | request_id=d1e89d8f7def4391b9a24307c86a110e",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037552279316000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:12.279316Z",
+        "message": "waiting for machine to be reachable on 0.0.0.0:8000 (waited 5.169985232s so far)",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "proxy"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037552280415000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:12.280415Z",
+        "message": "machine became reachable in 5.171092342s",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "proxy"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037552281446426",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:12.281446426Z",
+        "message": "11:19:12 | uvicorn.access | INFO | <ipv4>:61482 - \"OPTIONS /users HTTP/1.1\" 200",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037552298316000",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:12.298316Z",
+        "message": "Health check 'servicecheck-00-http-8000' on port 8000 is now passing.",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "health"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037552347959753",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:12.347959753Z",
+        "message": "11:19:12 | uvicorn.access | INFO | <ipv4>:61492 - \"POST /users HTTP/1.1\" 200 | request_id=ebdd594f9dac4b5db91e97fb93d372d4",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037552446789884",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:12.446789884Z",
+        "message": "11:19:12 | uvicorn.access | INFO | <ipv4>:61502 - \"GET /users/00000000-0000-0000-0000-000000000000/conversations?limit=50 HTTP/1.1\" 200 | request_id=c750f9b03afa4b078aa1bbab040a9cb3",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037552452785308",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:12.452785308Z",
+        "message": "11:19:12 | uvicorn.access | INFO | <ipv4>:61514 - \"GET /users/00000000-0000-0000-0000-000000000000/trips?limit=50 HTTP/1.1\" 200 | request_id=9d4315ff742640528f6bd49b95b0d5aa",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037552861183667",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:12.861183667Z",
+        "message": "11:19:12 | httpx | INFO | HTTP Request: GET https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=10&lat=*&lon=*&accept-language=en \"HTTP/1.1 200 OK\" | request_id=b4ee90caa0f544bca25840e42cf0c800",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037553357027188",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:13.357027188Z",
+        "message": "11:19:13 | httpx | INFO | HTTP Request: GET https://api.open-meteo.com/v1/forecast?latitude=*&longitude=*&current=temperature_2m%2Cweather_code&timezone=auto \"HTTP/1.1 200 OK\" | request_id=b4ee90caa0f544bca25840e42cf0c800",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037553358368851",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:13.358368851Z",
+        "message": "11:19:13 | uvicorn.access | INFO | <ipv4>:61526 - \"GET /weather/current?lat=*&lon=*&language=en HTTP/1.1\" 200 | request_id=b4ee90caa0f544bca25840e42cf0c800",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037555552102037",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:15.552102037Z",
+        "message": "11:19:15 | uvicorn.access | INFO | <ipv4>:61536 - \"GET /models HTTP/1.1\" 200 | request_id=9989b796ea2248f5b74c00b644a2f216",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037558013847758",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:18.013847758Z",
+        "message": "11:19:18 | uvicorn.access | INFO | <ipv4>:58686 - \"OPTIONS /conversations HTTP/1.1\" 200",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037558076238054",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:18.076238054Z",
+        "message": "11:19:18 | uvicorn.access | INFO | <ipv4>:58694 - \"POST /conversations HTTP/1.1\" 201 | request_id=b91de3b151e245639845f9adb2271eef",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037558139284651",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:18.139284651Z",
+        "message": "11:19:18 | uvicorn.access | INFO | <ipv4>:58710 - \"OPTIONS /chat HTTP/1.1\" 200",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037558150708800",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:18.1507088Z",
+        "message": "11:19:18 | uvicorn.access | INFO | <ipv4>:58722 - \"GET /conversations/00000000-0000-0000-0000-000000000000 HTTP/1.1\" 200 | request_id=1b2948b8424641e784f59099566721d4",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037558208305503",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:18.208305503Z",
+        "message": "11:19:18 | uvicorn.access | INFO | <ipv4>:58732 - \"POST /chat HTTP/1.1\" 200 | request_id=abc5b11d94ea458bb4e6674d995c292f",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037558966014892",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:18.966014892Z",
+        "message": "11:19:18 | httpx | INFO | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions \"HTTP/1.1 429 Too Many Requests\" | request_id=abc5b11d94ea458bb4e6674d995c292f",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037558978703373",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:18.978703373Z",
+        "message": "11:19:18 | src/models/model_router.py | WARNING | llm call guard (check the chat message is about travel) via nvidia/nemotron-3.5-super-vl:free: quota_exhausted in 756 ms, TooManyRequestsResponseError: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit | request_id=abc5b11d94ea458bb4e6674d995c292f",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037558981698835",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:18.981698835Z",
+        "message": "11:19:18 | src/guardrail/pipeline.py | WARNING | guard travel_only failed: QuotaExhausted | request_id=abc5b11d94ea458bb4e6674d995c292f",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037559053043777",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:19.053043777Z",
+        "message": "11:19:19 | uvicorn.access | INFO | <ipv4>:58750 - \"GET /conversations/00000000-0000-0000-0000-000000000000 HTTP/1.1\" 200 | request_id=b75ea313b3264f8aaf836aece50518cb",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037559053854191",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:19.053854191Z",
+        "message": "11:19:19 | uvicorn.access | INFO | <ipv4>:58746 - \"GET /users/00000000-0000-0000-0000-000000000000/conversations?limit=50 HTTP/1.1\" 200 | request_id=3c1416f66a3e4007adea32702932d89d",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037566878210938",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:26.878210938Z",
+        "message": "11:19:26 | uvicorn.access | INFO | <ipv4>:50180 - \"GET /health HTTP/1.1\" 200 | request_id=17d1a21cdb3b4a6bb94e8e88a20346e0",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037571136218030",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:31.13621803Z",
+        "message": "11:19:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037581882443502",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:41.882443502Z",
+        "message": "11:19:41 | uvicorn.access | INFO | <ipv4>:41212 - \"GET /health HTTP/1.1\" 200 | request_id=ed708eb14c5849bf8fd23a02f15ff56a",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037596886613856",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:19:56.886613856Z",
+        "message": "11:19:56 | uvicorn.access | INFO | <ipv4>:51276 - \"GET /health HTTP/1.1\" 200 | request_id=0fbf63e2affe48da8c150d36a2e51347",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037611890925882",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:20:11.890925882Z",
+        "message": "11:20:11 | uvicorn.access | INFO | <ipv4>:43210 - \"GET /health HTTP/1.1\" 200 | request_id=14ae97686801435a8c427541c61b535e",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037626894590387",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:20:26.894590387Z",
+        "message": "11:20:26 | uvicorn.access | INFO | <ipv4>:51508 - \"GET /health HTTP/1.1\" 200 | request_id=b379051624cf46c89cc3a4b05e173b7c",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037631224475740",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:20:31.22447574Z",
+        "message": "11:20:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037641898139940",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:20:41.89813994Z",
+        "message": "11:20:41 | uvicorn.access | INFO | <ipv4>:41110 - \"GET /health HTTP/1.1\" 200 | request_id=7be7617a617c4e9599b6933dab856fdc",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037656901956988",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:20:56.901956988Z",
+        "message": "11:20:56 | uvicorn.access | INFO | <ipv4>:48828 - \"GET /health HTTP/1.1\" 200 | request_id=59ac1dfd597c470e820b8d6e07c289dc",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037671905578772",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:21:11.905578772Z",
+        "message": "11:21:11 | uvicorn.access | INFO | <ipv4>:44060 - \"GET /health HTTP/1.1\" 200 | request_id=225c5b1ae6c844d2861fff6a1a9b5f0b",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037686908901811",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:21:26.908901811Z",
+        "message": "11:21:26 | uvicorn.access | INFO | <ipv4>:54586 - \"GET /health HTTP/1.1\" 200 | request_id=594c049ca0184cca9ef2acd6c6fd1f5a",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037691311439022",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:21:31.311439022Z",
+        "message": "11:21:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037701912685018",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:21:41.912685018Z",
+        "message": "11:21:41 | uvicorn.access | INFO | <ipv4>:59174 - \"GET /health HTTP/1.1\" 200 | request_id=097347a8419a455a94974f626d713d34",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037716916458615",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:21:56.916458615Z",
+        "message": "11:21:56 | uvicorn.access | INFO | <ipv4>:62520 - \"GET /health HTTP/1.1\" 200 | request_id=10c7ac49c8854bb4af9522f1878fa98a",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037731921037325",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:22:11.921037325Z",
+        "message": "11:22:11 | uvicorn.access | INFO | <ipv4>:38952 - \"GET /health HTTP/1.1\" 200 | request_id=dc8292e6b9ec4757b5c6d8acaef60297",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037746924602258",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:22:26.924602258Z",
+        "message": "11:22:26 | uvicorn.access | INFO | <ipv4>:63240 - \"GET /health HTTP/1.1\" 200 | request_id=c3cbbffee7f8493d8c713af127684c24",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037751397424348",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:22:31.397424348Z",
+        "message": "11:22:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037761928928365",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:22:41.928928365Z",
+        "message": "11:22:41 | uvicorn.access | INFO | <ipv4>:46442 - \"GET /health HTTP/1.1\" 200 | request_id=42510f2ac45a461d87b903c9b1c8ede2",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037776933038627",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:22:56.933038627Z",
+        "message": "11:22:56 | uvicorn.access | INFO | <ipv4>:59556 - \"GET /health HTTP/1.1\" 200 | request_id=b71f85646b62416d98b155aa1a3b9782",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037791936297415",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:23:11.936297415Z",
+        "message": "11:23:11 | uvicorn.access | INFO | <ipv4>:45578 - \"GET /health HTTP/1.1\" 200 | request_id=40cb7b921fcd4957aec88079a405cc97",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037806941059899",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:23:26.941059899Z",
+        "message": "11:23:26 | uvicorn.access | INFO | <ipv4>:40806 - \"GET /health HTTP/1.1\" 200 | request_id=560d310509ae411cab9e93bcda261797",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037811486356792",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:23:31.486356792Z",
+        "message": "11:23:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037822007836443",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:23:42.007836443Z",
+        "message": "11:23:42 | uvicorn.access | INFO | <ipv4>:45604 - \"GET /health HTTP/1.1\" 200 | request_id=fcc9314cdf4449a8973659cbde8f54a2",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037837011347755",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:23:57.011347755Z",
+        "message": "11:23:57 | uvicorn.access | INFO | <ipv4>:43378 - \"GET /health HTTP/1.1\" 200 | request_id=616320144a1e43699b1be2e70b920739",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037852019849775",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:24:12.019849775Z",
+        "message": "11:24:12 | uvicorn.access | INFO | <ipv4>:36170 - \"GET /health HTTP/1.1\" 200 | request_id=61f1cbf5bf1d4930886db26490985bed",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037867023718493",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:24:27.023718493Z",
+        "message": "11:24:27 | uvicorn.access | INFO | <ipv4>:47822 - \"GET /health HTTP/1.1\" 200 | request_id=3ea630d2ac444ab4af83a6b3c148ca34",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037871577131070",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:24:31.57713107Z",
+        "message": "11:24:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037882027980648",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:24:42.027980648Z",
+        "message": "11:24:42 | uvicorn.access | INFO | <ipv4>:40284 - \"GET /health HTTP/1.1\" 200 | request_id=9a2b6e01aa1949da8aa52a06f96af6c9",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037897031581652",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:24:57.031581652Z",
+        "message": "11:24:57 | uvicorn.access | INFO | <ipv4>:33964 - \"GET /health HTTP/1.1\" 200 | request_id=75682cf794604b658b6f00145277e4e4",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037912035092924",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:25:12.035092924Z",
+        "message": "11:25:12 | uvicorn.access | INFO | <ipv4>:47962 - \"GET /health HTTP/1.1\" 200 | request_id=d103c7689e7842ae9a8249e6df481e4a",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037927039037514",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:25:27.039037514Z",
+        "message": "11:25:27 | uvicorn.access | INFO | <ipv4>:54898 - \"GET /health HTTP/1.1\" 200 | request_id=c616ad43051c4690a0f361605cc00b84",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037931662622938",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:25:31.662622938Z",
+        "message": "11:25:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037942043499363",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:25:42.043499363Z",
+        "message": "11:25:42 | uvicorn.access | INFO | <ipv4>:56462 - \"GET /health HTTP/1.1\" 200 | request_id=1b5da7a0ca8340adb967dc7c5523467c",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037957047350651",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:25:57.047350651Z",
+        "message": "11:25:57 | uvicorn.access | INFO | <ipv4>:47622 - \"GET /health HTTP/1.1\" 200 | request_id=7c14672b18aa483992b12a23cd3cad3c",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037972052380889",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:26:12.052380889Z",
+        "message": "11:26:12 | uvicorn.access | INFO | <ipv4>:59690 - \"GET /health HTTP/1.1\" 200 | request_id=c7340afbd0b14a34a15ef145a39efb0f",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037987059575326",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:26:27.059575326Z",
+        "message": "11:26:27 | uvicorn.access | INFO | <ipv4>:58456 - \"GET /health HTTP/1.1\" 200 | request_id=2ccc81098c5649c489427e3cf33f3a82",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796037991750350472",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:26:31.750350472Z",
+        "message": "11:26:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038002063277311",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:26:42.063277311Z",
+        "message": "11:26:42 | uvicorn.access | INFO | <ipv4>:55560 - \"GET /health HTTP/1.1\" 200 | request_id=1aa604bddf924f6fb92d38d41e02f47a",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038017067428611",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:26:57.067428611Z",
+        "message": "11:26:57 | uvicorn.access | INFO | <ipv4>:53798 - \"GET /health HTTP/1.1\" 200 | request_id=c7da7598e42a40adb146ce7744324613",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038032071688703",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:27:12.071688703Z",
+        "message": "11:27:12 | uvicorn.access | INFO | <ipv4>:56162 - \"GET /health HTTP/1.1\" 200 | request_id=3085e95534b04f619d4fae10c073500a",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038047074975347",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:27:27.074975347Z",
+        "message": "11:27:27 | uvicorn.access | INFO | <ipv4>:36212 - \"GET /health HTTP/1.1\" 200 | request_id=6f91faf099db46668be3ec3608676a7e",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038051839013802",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:27:31.839013802Z",
+        "message": "11:27:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038062079101026",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:27:42.079101026Z",
+        "message": "11:27:42 | uvicorn.access | INFO | <ipv4>:32852 - \"GET /health HTTP/1.1\" 200 | request_id=074ae5c4c8194f1f808e17ca9f6562c3",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038077082728577",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:27:57.082728577Z",
+        "message": "11:27:57 | uvicorn.access | INFO | <ipv4>:40336 - \"GET /health HTTP/1.1\" 200 | request_id=3b68ee2e01104458bf419921abe4d0c3",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038092087085210",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:28:12.08708521Z",
+        "message": "11:28:12 | uvicorn.access | INFO | <ipv4>:42942 - \"GET /health HTTP/1.1\" 200 | request_id=5fd14c28508d4d3e9d5d33ed54cefe6f",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038107091014265",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:28:27.091014265Z",
+        "message": "11:28:27 | uvicorn.access | INFO | <ipv4>:53374 - \"GET /health HTTP/1.1\" 200 | request_id=7413d837c8c64d6cac54655ce54e148c",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038111928807154",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:28:31.928807154Z",
+        "message": "11:28:31 | src/service/worker/worker.py | INFO | worker 8d99044fe72d18-597 heartbeat",
+        "level": "info",
+        "instance": "8d99044fe72d18",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "8d99044fe72d18",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038122095160085",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:28:42.095160085Z",
+        "message": "11:28:42 | uvicorn.access | INFO | <ipv4>:36090 - \"GET /health HTTP/1.1\" 200 | request_id=f34128236f9449aab09be650b1b6bd9b",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "00000000000000000123456789abcdef0123456789abcdef-1796038137099502148",
+      "type": "logs",
+      "attributes": {
+        "timestamp": "2026-11-30T11:28:57.099502148Z",
+        "message": "11:28:57 | uvicorn.access | INFO | <ipv4>:49368 - \"GET /health HTTP/1.1\" 200 | request_id=11295bec50534a6fbeb6523043699e84",
+        "level": "info",
+        "instance": "080d700f256418",
+        "region": "sin",
+        "meta": {
+          "region": "sin",
+          "instance": "080d700f256418",
+          "event": {
+            "provider": "app"
+          },
+          "http": null,
+          "error": null,
+          "url": null
+        }
+      }
+    }
+  ],
+  "meta": {
+    "next_token": "1796038137099502148"
+  }
+}

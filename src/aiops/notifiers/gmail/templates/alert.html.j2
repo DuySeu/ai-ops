@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<body style="font-family: Arial, sans-serif; font-size: 14px; color: #222;">
+<h2 style="font-size: 16px;">{{ heading }}</h2>
+<table style="border-collapse: collapse;">
+{% for label, value in fields %}
+  <tr>
+    <td style="padding: 2px 12px 2px 0; color: #666; vertical-align: top;">{{ label }}</td>
+    <td style="padding: 2px 0;">{{ value }}</td>
+  </tr>
+{% endfor %}
+</table>
+{% if issues %}
+<table style="border-collapse: collapse; margin-top: 12px;">
+  <tr>
+    <th align="left" style="padding: 4px 12px 4px 0;">Issue</th>
+    <th align="left" style="padding: 4px 12px 4px 0;">Service</th>
+    <th align="right" style="padding: 4px 12px 4px 0;">Mới</th>
+    <th align="right" style="padding: 4px 12px 4px 0;">Tổng</th>
+    <th align="left" style="padding: 4px 0;">Gần nhất</th>
+  </tr>
+{% for issue in issues %}
+  <tr>
+    <td style="padding: 2px 12px 2px 0;">{{ issue.title }}</td>
+    <td style="padding: 2px 12px 2px 0;">{{ issue.service }}</td>
+    <td align="right" style="padding: 2px 12px 2px 0;">{{ issue.new_count }}</td>
+    <td align="right" style="padding: 2px 12px 2px 0;">{{ issue.total_count }}</td>
+    <td style="padding: 2px 0;">{{ issue.last_seen }}</td>
+  </tr>
+{% endfor %}
+</table>
+{% endif %}
+{% for label, text in blocks %}
+<h3 style="font-size: 14px; margin-bottom: 4px;">{{ label }}</h3>
+<pre style="background: #f5f5f5; padding: 8px; white-space: pre-wrap;">{{ text }}</pre>
+{% endfor %}
+<p style="color: #999; font-size: 12px;">ai-ops</p>
+</body>
+</html>

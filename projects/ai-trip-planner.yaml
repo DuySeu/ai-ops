@@ -1,0 +1,19 @@
+id: ai-trip-planner
+environments:
+  production:
+    sources:
+      - type: fly
+        apps: [ai-trip-api]               # every process group of the app
+    health_checks:
+      - url: https://ai-trip-api.fly.dev/ready
+        interval_s: 60
+        failures_before_alert: 3
+notify:
+  - channel: gmail
+    to_env: ALERT_RECIPIENTS_AI_TRIP_PLANNER   # env var holding the addresses; never commit addresses
+policy:                                        # empty = defaults
+  daily_cap: 100
+  digest_interval_min: 30
+  retention_days: 30
+ignore:
+  - logger: uvicorn.access

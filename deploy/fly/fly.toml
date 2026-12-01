@@ -1,0 +1,43 @@
+# ai-ops on Fly: one image, two process groups. Not deployed yet; ai-ops runs locally for now.
+# Deploy from the repo root so the build context holds src/, sql/, scripts/, projects/
+# (untested; check how flyctl resolves the dockerfile path below on the first deploy):
+#   fly deploy --config deploy/fly/fly.toml
+# Secrets (fly secrets set): DATABASE_URL, INGEST_TOKENS, FLY_API_TOKEN, GMAIL_USER,
+# GMAIL_APP_PASSWORD, ALERT_RECIPIENTS_<PROJECT>. DATABASE_URL must point to a Postgres that is
+# not shared with a monitored app (design section 11).
+app = "ai-ops"
+primary_region = "sin"
+
+[build]
+  dockerfile = "../../Dockerfile"
+
+[deploy]
+  release_command = "python scripts/migrate.py"
+
+[processes]
+  api = "uvicorn aiops.api.main:app_factory --factory --host 0.0.0.0 --port 8000"
+  worker = "python -m aiops.workers.main"
+
+[env]
+  LOG_LEVEL = "INFO"
+
+# Public HTTPS for collectors pushing to /ingest/{source}; keep one machine up so pushes land
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["api"]
+
+  [[http_service.checks]]
+    method = "GET"
+    path = "/health"
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "10s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
+  processes = ["api", "worker"]

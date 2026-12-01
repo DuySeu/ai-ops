@@ -1,0 +1,19 @@
+{{ heading }}
+
+{% for label, value in fields %}
+{{ label }}: {{ value }}
+{% endfor %}
+{% if issues %}
+
+{% for issue in issues %}
+- {{ issue.title }} [{{ issue.service }}]: +{{ issue.new_count }} (tổng {{ issue.total_count }}), gần nhất {{ issue.last_seen }}
+{% endfor %}
+{% endif %}
+{% for label, text in blocks %}
+
+{{ label }}:
+{{ text }}
+{% endfor %}
+
+--
+ai-ops

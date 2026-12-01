@@ -1,0 +1,17 @@
+# Push Fly logs to ai-ops: POST ${AIOPS_INGEST_URL}/ingest/fly with a JSON array of NATS events.
+# "log_json" is the transform fly-log-shipper defines on its NATS source (. = parse_json!(.message)),
+# so each event has the shape FlyPushParser expects: event, fly.app, fly.region, log, message, timestamp.
+[sinks.ai_ops]
+type = "http"
+inputs = ["log_json"]
+uri = "${AIOPS_INGEST_URL}/ingest/fly"
+method = "post"
+encoding.codec = "json"
+compression = "none"
+
+# Must match one of INGEST_TOKENS on the ai-ops side
+request.headers.Authorization = "Bearer ${INGEST_TOKEN}"
+
+# ai-ops refuses bodies over 5 MB
+batch.max_bytes = 1000000
+batch.timeout_secs = 5
