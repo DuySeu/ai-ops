@@ -4,7 +4,7 @@ import re
 from collections.abc import Sequence
 from dataclasses import dataclass
 
-from aiops.core.models import Level, LogEvent
+from core.models import Level, LogEvent
 
 
 # Drop events from a logger and/or whose message matches a regex

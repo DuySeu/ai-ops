@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from aiops.core.traceback_parse import parse_python_traceback
+from core.traceback_parse import parse_python_traceback
 
 TB = """Traceback (most recent call last):
   File "/app/src/api/routes/chat.py", line 40, in post_message

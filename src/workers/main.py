@@ -1,6 +1,6 @@
 """Worker process: pull sources, health probes, dispatcher and maintenance, each on its own loop.
 
-Run with `python -m aiops.workers.main`.
+Run with `python -m workers.main`.
 """
 
 from __future__ import annotations
@@ -19,17 +19,18 @@ import httpx
 from psycopg import AsyncConnection
 from psycopg_pool import AsyncConnectionPool
 
-from aiops.config.projects import ConfigError, ProjectConfig, load_projects
-from aiops.core.ports import PullSource
-from aiops.dispatch import dispatch_due
-from aiops.maintenance import apply_retention, resolve_stale, run_digests
-from aiops.notifiers.registry import build_notifiers, known_channels
-from aiops.processing import ingest_events
-from aiops.settings import load_settings, runtime_env
-from aiops.sources.health.probe import HealthProbe
-from aiops.sources.registry import build_pull_sources
-from aiops.storage.db import MIGRATIONS_DIR, apply_migrations, open_pool
-from aiops.storage.repositories.projects import upsert_projects
+from config.projects import ConfigError, ProjectConfig, load_projects
+from core.ports import PullSource
+from dispatch import dispatch_due
+from logger import setup_logging
+from maintenance import apply_retention, resolve_stale, run_digests
+from notifiers.registry import build_notifiers, known_channels
+from processing import ingest_events
+from settings import load_settings, runtime_env
+from sources.health.probe import HealthProbe
+from sources.registry import build_pull_sources
+from storage.db import MIGRATIONS_DIR, apply_migrations, open_pool
+from storage.repositories.projects import upsert_projects
 
 DISPATCH_INTERVAL_S = 5
 DIGEST_INTERVAL_S = 60
@@ -71,9 +72,7 @@ async def run_every(
 # Start every loop and run until SIGINT or SIGTERM
 async def main() -> None:
     settings = load_settings()
-    logging.basicConfig(
-        level=settings.log_level, format="%(asctime)s %(levelname)s %(name)s %(message)s"
-    )
+    setup_logging(level=settings.log_level)
     # httpx logs every request at INFO, one line per poll and probe
     for name in ("httpx", "httpcore"):
         logging.getLogger(name).setLevel(logging.WARNING)

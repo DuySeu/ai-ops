@@ -12,8 +12,8 @@ from psycopg.pq import TransactionStatus
 from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
 
-from aiops.core.models import Alert, AlertKind
-from aiops.storage.db import QUERIES_DIR, load_queries
+from core.models import Alert, AlertKind
+from storage.db import QUERIES_DIR, load_queries
 
 QUERIES = load_queries(QUERIES_DIR / "outbox.sql")
 

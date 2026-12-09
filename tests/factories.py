@@ -3,7 +3,7 @@ from __future__ import annotations
 from datetime import UTC, datetime
 from typing import Any
 
-from aiops.core.models import Alert, AlertKind, ExceptionInfo, Level, LogEvent
+from core.models import Alert, AlertKind, ExceptionInfo, Level, LogEvent
 
 
 # Build a LogEvent with test defaults, overriding any field

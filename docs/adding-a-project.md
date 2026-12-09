@@ -4,7 +4,7 @@ Một dự án là một file `projects/<id>.yaml`. Không cần sửa code.
 
 ## 1. App ghi log thế nào
 
-ai-ops đọc được cả log text, nhưng log JSON một dòng cho kết quả tốt hơn nhiều: có level thật, logger, file, hàm, cả traceback trong một dòng và các trường ngữ cảnh. Các trường ai-ops đọc (xem `parse_fly_line` trong `src/aiops/sources/fly/parser.py`):
+ai-ops đọc được cả log text, nhưng log JSON một dòng cho kết quả tốt hơn nhiều: có level thật, logger, file, hàm, cả traceback trong một dòng và các trường ngữ cảnh. Các trường ai-ops đọc (xem `parse_fly_line` trong `src/sources/fly/parser.py`):
 
 ```json
 {"ts": "2026-11-30T11:19:18.771Z", "level": "ERROR", "logger": "src.api.routes.trips",
@@ -13,7 +13,7 @@ ai-ops đọc được cả log text, nhưng log JSON một dòng cho kết qu�
  "ctx": {"request_id": "..."}}
 ```
 
-trip-planner bật định dạng này bằng `LOG_FORMAT=json` trong `[env]` của `fly.toml`. Với log text, level được đoán từ từ khoá đầu tiên (`ERROR`, `CRITICAL`, `WARNING`...) hoặc tên exception dạng `SomeError:`. Mỗi dòng của traceback text là một event riêng.
+Module logging chung của Lab (`skillkit/project/logger.py`, cũng là `src/logger.py` của ai-ops) ghi đúng định dạng này khi `ENVIRONMENT=production`; roamly (app `ai-trip-api`) bật nó bằng `ENVIRONMENT = "production"` trong `[env]` của `fly.toml`. Với log text, level được đoán từ từ khoá đầu tiên (`ERROR`, `CRITICAL`, `WARNING`...) hoặc tên exception dạng `SomeError:`. Mỗi dòng của traceback text là một event riêng.
 
 ## 2. Viết `projects/<id>.yaml`
 
@@ -66,7 +66,7 @@ Không ghi địa chỉ vào yaml. Biến thiếu hoặc rỗng thì `api` và `
 Kiểm tra cấu hình trước khi build:
 
 ```bash
-PYTHONPATH=src UV_PROJECT_ENVIRONMENT=../.venv uv run --no-sync python -c "from aiops.config.projects import load_projects; from aiops.notifiers.registry import known_channels; from aiops.settings import load_settings, runtime_env; print(list(load_projects(load_settings().projects_dir, runtime_env(), known_channels())))"
+PYTHONPATH=src UV_PROJECT_ENVIRONMENT=../.venv uv run --no-sync python -c "from config.projects import load_projects; from notifiers.registry import known_channels; from settings import load_settings, runtime_env; print(list(load_projects(load_settings().projects_dir, runtime_env(), known_channels())))"
 ```
 
 Rồi chạy lại (thư mục `projects/` được copy vào image nên cần `--build`):

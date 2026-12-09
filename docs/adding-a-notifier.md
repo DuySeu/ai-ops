@@ -1,10 +1,10 @@
 # Thêm một kênh cảnh báo
 
-Kênh cảnh báo là adapter trong `src/aiops/notifiers/<tên>/`, theo protocol `Notifier` trong `src/aiops/core/ports.py`. Outbox, trần, thử lại và redact đã có sẵn trong `src/aiops/dispatch.py`. Không sửa `core/`, không cần migration (cột `channel` của `alerts_outbox` là `text`).
+Kênh cảnh báo là adapter trong `src/notifiers/<tên>/`, theo protocol `Notifier` trong `src/core/ports.py`. Outbox, trần, thử lại và redact đã có sẵn trong `src/dispatch.py`. Không sửa `core/`, không cần migration (cột `channel` của `alerts_outbox` là `text`).
 
 ## 1. Class notifier
 
-Tạo `src/aiops/notifiers/<tên>/notifier.py`:
+Tạo `src/notifiers/<tên>/notifier.py`:
 
 ```python
 class TelegramNotifier:
@@ -37,12 +37,12 @@ class TelegramNotifier:
 | `digest` | `issues`: danh sách `title`, `service`, `new_count`, `total_count`, `last_seen` |
 | `cap_reached` | `cap` |
 
-Mọi loại có `project_id`. Thời gian là chuỗi ISO 8601 UTC, hiển thị theo `DISPLAY_TIMEZONE`. Cách Gmail dựng tiêu đề và thân ở `src/aiops/notifiers/gmail/render.py` là mẫu tốt để chép.
+Mọi loại có `project_id`. Thời gian là chuỗi ISO 8601 UTC, hiển thị theo `DISPLAY_TIMEZONE`. Cách Gmail dựng tiêu đề và thân ở `src/notifiers/gmail/render.py` là mẫu tốt để chép.
 
 ## 3. Credential và đăng ký
 
-- Thêm biến vào `Settings` (`src/aiops/settings.py`, dùng `SecretStr` cho secret) và vào `.env.example` kèm comment.
-- Trong `src/aiops/notifiers/registry.py`:
+- Thêm biến vào `Settings` (`src/settings.py`, dùng `SecretStr` cho secret) và vào `.env.example` kèm comment.
+- Trong `src/notifiers/registry.py`:
   - thêm `TelegramNotifier.channel` vào `known_channels()`, để yaml được phép dùng tên kênh này;
   - trong `build_notifiers()`, tạo notifier khi đủ credential.
 

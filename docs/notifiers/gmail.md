@@ -1,6 +1,6 @@
 # Kênh Gmail
 
-Code: `src/aiops/notifiers/gmail/notifier.py` (gửi), `src/aiops/notifiers/gmail/render.py` (tiêu đề, thân), `src/aiops/notifiers/gmail/templates/` (bản text và HTML).
+Code: `src/notifiers/gmail/notifier.py` (gửi), `src/notifiers/gmail/render.py` (tiêu đề, thân), `src/notifiers/gmail/templates/` (bản text và HTML).
 
 Gửi qua SMTP `smtp.gmail.com:587` với STARTTLS, đăng nhập bằng `GMAIL_USER` và `GMAIL_APP_PASSWORD`. Mỗi alert là một email gửi tới mọi người nhận của dự án, có cả phần text và HTML. Timeout 30 giây.
 

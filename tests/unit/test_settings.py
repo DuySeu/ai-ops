@@ -3,7 +3,7 @@ from __future__ import annotations
 import pytest
 from pydantic import ValidationError
 
-from aiops.settings import Settings, load_settings, runtime_env
+from settings import Settings, load_settings, runtime_env
 
 
 def test_ingest_tokens_split_on_comma(monkeypatch):

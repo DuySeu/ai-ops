@@ -11,10 +11,10 @@ from psycopg import AsyncConnection
 from psycopg_pool import AsyncConnectionPool
 from pydantic import BaseModel
 
-from aiops.api.envelope import ApiResponse
-from aiops.config.projects import ProjectConfig
-from aiops.core.ports import PushParser
-from aiops.processing import ingest_events
+from api.envelope import ApiResponse
+from config.projects import ProjectConfig
+from core.ports import PushParser
+from processing import ingest_events
 
 MAX_BODY_BYTES = 5 * 1024 * 1024
 BEARER = "Bearer "

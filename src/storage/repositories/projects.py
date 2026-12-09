@@ -9,8 +9,8 @@ from typing import Any
 from psycopg import AsyncConnection
 from psycopg.types.json import Jsonb
 
-from aiops.config.projects import ProjectConfig
-from aiops.storage.db import QUERIES_DIR, load_queries
+from config.projects import ProjectConfig
+from storage.db import QUERIES_DIR, load_queries
 
 QUERIES = load_queries(QUERIES_DIR / "projects.sql")
 

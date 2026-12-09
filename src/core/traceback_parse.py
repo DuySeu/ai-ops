@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 
-from aiops.core.models import ExceptionInfo
+from core.models import ExceptionInfo
 
 TRACEBACK_HEADER = "Traceback (most recent call last):"
 FRAME_RE = re.compile(r'^[\s|]*File "(?P<file>[^"]+)", line \d+, in (?P<function>\S+)')

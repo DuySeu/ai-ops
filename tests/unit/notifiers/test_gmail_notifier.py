@@ -6,8 +6,8 @@ from zoneinfo import ZoneInfo
 import aiosmtplib
 import pytest
 
-from aiops.core.ports import NotifyError
-from aiops.notifiers.gmail.notifier import GmailNotifier
+from core.ports import NotifyError
+from notifiers.gmail.notifier import GmailNotifier
 from tests.factories import new_alert
 
 VN = ZoneInfo("Asia/Ho_Chi_Minh")

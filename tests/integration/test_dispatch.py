@@ -8,13 +8,13 @@ from zoneinfo import ZoneInfo
 import pytest
 from psycopg import AsyncConnection
 
-from aiops.config.projects import PolicyConfig
-from aiops.core.models import Alert, AlertKind
-from aiops.core.ports import NotifyError
-from aiops.dispatch import MAX_ATTEMPTS, backoff, dispatch_due
-from aiops.notifiers.gmail.notifier import GmailNotifier
-from aiops.settings import Settings
-from aiops.storage.repositories import outbox
+from config.projects import PolicyConfig
+from core.models import Alert, AlertKind
+from core.ports import NotifyError
+from dispatch import MAX_ATTEMPTS, backoff, dispatch_due
+from notifiers.gmail.notifier import GmailNotifier
+from settings import Settings
+from storage.repositories import outbox
 from tests.factories import new_alert
 
 T0 = datetime(2026, 11, 30, 3, tzinfo=UTC)

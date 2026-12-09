@@ -9,7 +9,7 @@ from psycopg import AsyncConnection
 from psycopg_pool import AsyncConnectionPool
 from pydantic import BaseModel
 
-from aiops.api.envelope import ApiResponse
+from api.envelope import ApiResponse
 
 READY_TIMEOUT_S = 5.0
 

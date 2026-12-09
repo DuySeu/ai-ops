@@ -5,7 +5,7 @@ from datetime import UTC, datetime
 import httpx
 import pytest
 
-from aiops.sources.fly.client import FlyLogsClient, FlyMachinesClient, decode_page
+from sources.fly.client import FlyLogsClient, FlyMachinesClient, decode_page
 
 TOKEN = "FlyV1 test-token"
 

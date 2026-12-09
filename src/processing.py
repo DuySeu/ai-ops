@@ -10,13 +10,13 @@ from typing import Any
 import psycopg
 from psycopg import AsyncConnection
 
-from aiops.config.projects import ProjectConfig
-from aiops.core.fingerprint import fingerprint, issue_title
-from aiops.core.models import Alert, AlertKind, LogEvent
-from aiops.core.policy import Decision, decide
-from aiops.core.rules import should_alert, should_store
-from aiops.storage.repositories import events as events_repo
-from aiops.storage.repositories import issues, outbox
+from config.projects import ProjectConfig
+from core.fingerprint import fingerprint, issue_title
+from core.models import Alert, AlertKind, LogEvent
+from core.policy import Decision, decide
+from core.rules import should_alert, should_store
+from storage.repositories import events as events_repo
+from storage.repositories import issues, outbox
 
 MAX_STACKTRACE_LINES = 50
 

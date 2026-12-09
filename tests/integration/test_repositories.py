@@ -9,9 +9,9 @@ import pytest
 from psycopg import AsyncConnection
 from psycopg.rows import TupleRow
 
-from aiops.core.models import Alert, AlertKind
-from aiops.storage.db import MIGRATIONS_DIR, apply_migrations
-from aiops.storage.repositories import cursors, events, health_state, issues, outbox, projects
+from core.models import Alert, AlertKind
+from storage.db import MIGRATIONS_DIR, apply_migrations
+from storage.repositories import cursors, events, health_state, issues, outbox, projects
 from tests.factories import make_event
 
 T0 = datetime(2026, 11, 30, tzinfo=UTC)

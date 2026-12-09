@@ -14,7 +14,7 @@ from datetime import UTC, datetime
 
 import httpx
 
-from aiops.settings import load_settings
+from settings import load_settings
 
 FAKE_TRACEBACK = """Traceback (most recent call last):
   File "/app/src/api/routes/trips.py", line 88, in create_trip

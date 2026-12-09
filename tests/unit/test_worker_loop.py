@@ -7,9 +7,9 @@ from typing import Any
 
 import pytest
 
-from aiops.workers import main as worker
-from aiops.workers.main import run_every
 from tests.factories import make_event
+from workers import main as worker
+from workers.main import run_every
 
 
 async def test_run_every_survives_exceptions():

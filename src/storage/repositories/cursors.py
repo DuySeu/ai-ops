@@ -6,7 +6,7 @@ from typing import Any
 
 from psycopg import AsyncConnection
 
-from aiops.storage.db import QUERIES_DIR, load_queries
+from storage.db import QUERIES_DIR, load_queries
 
 QUERIES = load_queries(QUERIES_DIR / "cursors.sql")
 

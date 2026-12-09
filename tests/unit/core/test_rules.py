@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import re
 
-from aiops.core.models import Level
-from aiops.core.rules import IgnoreRule, is_ignored, should_alert, should_store
+from core.models import Level
+from core.rules import IgnoreRule, is_ignored, should_alert, should_store
 from tests.factories import make_event
 
 

@@ -9,13 +9,13 @@ from psycopg import AsyncConnection
 from psycopg_pool import AsyncConnectionPool
 from pydantic import SecretStr
 
-from aiops.config.projects import ConfigError, ProjectConfig
-from aiops.core.models import LogEvent
-from aiops.settings import Settings
-from aiops.sources.fly.client import FlyLogsClient, FlyMachinesClient
-from aiops.sources.fly.puller import FlyPuller
-from aiops.sources.registry import build_pull_sources
-from aiops.storage.repositories.cursors import get_cursor, set_cursor
+from config.projects import ConfigError, ProjectConfig
+from core.models import LogEvent
+from settings import Settings
+from sources.fly.client import FlyLogsClient, FlyMachinesClient
+from sources.fly.puller import FlyPuller
+from sources.registry import build_pull_sources
+from storage.repositories.cursors import get_cursor, set_cursor
 
 type Pool = AsyncConnectionPool[AsyncConnection[Any]]
 type Handler = Callable[[httpx.Request], httpx.Response]

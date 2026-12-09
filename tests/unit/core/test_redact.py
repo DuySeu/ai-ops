@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from aiops.core.redact import redact, redact_payload
+from core.redact import redact, redact_payload
 
 
 def test_redact_secrets():

@@ -8,10 +8,10 @@ from typing import Any
 
 from psycopg import AsyncConnection
 
-from aiops.config.projects import ProjectConfig
-from aiops.core.models import Alert, AlertKind
-from aiops.storage.repositories import events, issues, outbox
-from aiops.storage.repositories.projects import get_last_digest_at, set_last_digest_at
+from config.projects import ProjectConfig
+from core.models import Alert, AlertKind
+from storage.repositories import events, issues, outbox
+from storage.repositories.projects import get_last_digest_at, set_last_digest_at
 
 OUTBOX_RETENTION = timedelta(days=7)
 

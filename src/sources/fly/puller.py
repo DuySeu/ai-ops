@@ -8,10 +8,10 @@ from typing import Any
 from psycopg import AsyncConnection
 from psycopg_pool import AsyncConnectionPool
 
-from aiops.core.models import LogEvent
-from aiops.sources.fly.client import FlyLogLine, FlyLogsClient, FlyMachinesClient
-from aiops.sources.fly.parser import parse_fly_line
-from aiops.storage.repositories.cursors import get_cursor, set_cursor
+from core.models import LogEvent
+from sources.fly.client import FlyLogLine, FlyLogsClient, FlyMachinesClient
+from sources.fly.parser import parse_fly_line
+from storage.repositories.cursors import get_cursor, set_cursor
 
 PAGE_SIZE = 100
 MAX_PAGES = 10

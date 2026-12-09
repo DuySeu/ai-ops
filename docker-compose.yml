@@ -33,14 +33,14 @@ services:
   # HTTP API (health, readiness, push ingest) on localhost:8100
   api:
     <<: *app
-    command: sh -c "python scripts/migrate.py && exec uvicorn aiops.api.main:app_factory --factory --host 0.0.0.0 --port 8000"
+    command: sh -c "python scripts/migrate.py && exec uvicorn api.main:app_factory --factory --host 0.0.0.0 --port 8000"
     ports:
       - "127.0.0.1:8100:8000"
 
   # Pull sources, health probes, alert dispatcher and maintenance loops
   worker:
     <<: *app
-    command: sh -c "python scripts/migrate.py && exec python -m aiops.workers.main"
+    command: sh -c "python scripts/migrate.py && exec python -m workers.main"
 
 volumes:
   aiops-db-data:

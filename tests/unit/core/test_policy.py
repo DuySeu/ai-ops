@@ -4,8 +4,8 @@ from datetime import UTC, datetime, timedelta, timezone
 
 import pytest
 
-from aiops.core.models import AlertKind
-from aiops.core.policy import CapVerdict, Decision, cap_verdict, decide, utc_day_start
+from core.models import AlertKind
+from core.policy import CapVerdict, Decision, cap_verdict, decide, utc_day_start
 
 
 @pytest.mark.parametrize(

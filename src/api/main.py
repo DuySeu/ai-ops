@@ -1,6 +1,6 @@
 """The HTTP API: health, readiness and push ingest.
 
-Run: `uvicorn aiops.api.main:app_factory --factory --port 8100`. On Windows add
+Run: `uvicorn api.main:app_factory --factory --port 8100`. On Windows add
 `--loop asyncio:SelectorEventLoop`, because psycopg async cannot run on the Proactor loop.
 """
 
@@ -12,14 +12,15 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 
-from aiops.api.envelope import register_error_handlers
-from aiops.api.routes import health, ingest
-from aiops.config.projects import ProjectConfig, load_projects
-from aiops.core.ports import PushParser
-from aiops.notifiers.registry import known_channels
-from aiops.settings import Settings, load_settings, runtime_env
-from aiops.sources.registry import build_push_parsers
-from aiops.storage.db import open_pool
+from api.envelope import register_error_handlers
+from api.routes import health, ingest
+from config.projects import ProjectConfig, load_projects
+from core.ports import PushParser
+from logger import setup_logging
+from notifiers.registry import known_channels
+from settings import Settings, load_settings, runtime_env
+from sources.registry import build_push_parsers
+from storage.db import open_pool
 
 
 # Build the app; tests inject settings, projects and parsers, production loads them at startup
@@ -33,7 +34,7 @@ def app_factory(
     @asynccontextmanager
     async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         app_settings = settings or load_settings()
-        logging.basicConfig(level=app_settings.log_level)
+        setup_logging(level=app_settings.log_level)
         # httpx logs every request at INFO; keep its warnings only
         for name in ("httpx", "httpcore"):
             logging.getLogger(name).setLevel(logging.WARNING)

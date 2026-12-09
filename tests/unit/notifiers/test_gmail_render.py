@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from zoneinfo import ZoneInfo
 
-from aiops.core.models import Alert, AlertKind
-from aiops.notifiers.gmail.render import render_email
+from core.models import Alert, AlertKind
+from notifiers.gmail.render import render_email
 from tests.factories import new_alert
 
 VN = ZoneInfo("Asia/Ho_Chi_Minh")

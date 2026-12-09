@@ -9,12 +9,12 @@ import httpx
 from psycopg import AsyncConnection
 from psycopg_pool import AsyncConnectionPool
 
-from aiops.config.projects import ConfigError, ProjectConfig
-from aiops.core.ports import PullSource, PushParser
-from aiops.settings import Settings
-from aiops.sources.fly.client import FlyLogsClient, FlyMachinesClient
-from aiops.sources.fly.parser import FlyPushParser
-from aiops.sources.fly.puller import FlyPuller
+from config.projects import ConfigError, ProjectConfig
+from core.ports import PullSource, PushParser
+from settings import Settings
+from sources.fly.client import FlyLogsClient, FlyMachinesClient
+from sources.fly.parser import FlyPushParser
+from sources.fly.puller import FlyPuller
 
 
 # One pull source per (project, environment, source, app); Fly sources need FLY_API_TOKEN

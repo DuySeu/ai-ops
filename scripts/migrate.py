@@ -11,8 +11,8 @@ import logging
 
 import psycopg
 
-from aiops.settings import load_settings
-from aiops.storage.db import MIGRATIONS_DIR, apply_migrations
+from settings import load_settings
+from storage.db import MIGRATIONS_DIR, apply_migrations
 
 logger = logging.getLogger(__name__)
 

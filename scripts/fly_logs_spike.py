@@ -19,7 +19,7 @@ from typing import Any
 
 import httpx
 
-from aiops.settings import load_settings
+from settings import load_settings
 
 LOGS_URL = "https://api.fly.io/api/v1/apps/{app}/logs"
 MACHINES_URL = "https://api.machines.dev/v1/apps/{app}/machines"

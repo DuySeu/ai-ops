@@ -5,13 +5,13 @@ from typing import Any
 
 from psycopg import AsyncConnection
 
-from aiops.config.projects import ProjectConfig
-from aiops.core.fingerprint import fingerprint
-from aiops.core.models import Level
-from aiops.processing import ingest_events
-from aiops.sources.fly.client import FlyLogLine
-from aiops.sources.fly.parser import parse_fly_line
-from aiops.storage.repositories import issues
+from config.projects import ProjectConfig
+from core.fingerprint import fingerprint
+from core.models import Level
+from processing import ingest_events
+from sources.fly.client import FlyLogLine
+from sources.fly.parser import parse_fly_line
+from storage.repositories import issues
 from tests.factories import info_with, make_event
 
 T0 = datetime(2026, 11, 30, tzinfo=UTC)

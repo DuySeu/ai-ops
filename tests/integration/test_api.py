@@ -10,12 +10,12 @@ import httpx
 import psycopg
 import pytest_asyncio
 
-from aiops.api.main import app_factory
-from aiops.config.projects import ProjectConfig
-from aiops.core.models import LogEvent
-from aiops.core.ports import PushParser
-from aiops.settings import Settings
-from aiops.storage.repositories.projects import upsert_projects
+from api.main import app_factory
+from config.projects import ProjectConfig
+from core.models import LogEvent
+from core.ports import PushParser
+from settings import Settings
+from storage.repositories.projects import upsert_projects
 from tests.factories import make_event
 
 AUTH = {"Authorization": "Bearer t1"}

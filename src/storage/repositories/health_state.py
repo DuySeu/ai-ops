@@ -9,7 +9,7 @@ from typing import Any
 from psycopg import AsyncConnection
 from psycopg.rows import class_row
 
-from aiops.storage.db import QUERIES_DIR, load_queries
+from storage.db import QUERIES_DIR, load_queries
 
 QUERIES = load_queries(QUERIES_DIR / "health_state.sql")
 

@@ -8,7 +8,7 @@ from typing import Annotated, Literal
 import yaml
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, ValidationError, model_validator
 
-from aiops.core.rules import IgnoreRule
+from core.rules import IgnoreRule
 
 
 # Raised when a projects/*.yaml file is invalid; the message starts with the file name

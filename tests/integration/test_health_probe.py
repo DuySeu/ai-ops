@@ -9,9 +9,9 @@ import httpx
 from psycopg import AsyncConnection
 from psycopg_pool import AsyncConnectionPool
 
-from aiops.config.projects import HealthCheckConfig, ProjectConfig
-from aiops.core.models import AlertKind
-from aiops.sources.health.probe import HealthProbe
+from config.projects import HealthCheckConfig, ProjectConfig
+from core.models import AlertKind
+from sources.health.probe import HealthProbe
 
 T0 = datetime(2026, 11, 30, tzinfo=UTC)
 URL = "http://app.test/health"

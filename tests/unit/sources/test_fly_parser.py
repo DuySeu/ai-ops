@@ -9,11 +9,11 @@ from typing import Any
 
 import pytest
 
-from aiops.config.projects import ProjectConfig
-from aiops.core.models import Level
-from aiops.core.rules import should_alert
-from aiops.sources.fly.client import FlyLogLine, FlyLogPage, decode_page
-from aiops.sources.fly.parser import MAX_RAW, FlyPushParser, parse_fly_line
+from config.projects import ProjectConfig
+from core.models import Level
+from core.rules import should_alert
+from sources.fly.client import FlyLogLine, FlyLogPage, decode_page
+from sources.fly.parser import MAX_RAW, FlyPushParser, parse_fly_line
 
 FIXTURES = Path(__file__).resolve().parents[2] / "fixtures" / "fly"
 KW: dict[str, str] = {

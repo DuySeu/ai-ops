@@ -11,13 +11,13 @@ from jinja2 import TemplateError
 from psycopg import AsyncConnection
 from psycopg_pool import AsyncConnectionPool
 
-from aiops.config.projects import ProjectConfig, recipients
-from aiops.core.models import Alert, AlertKind
-from aiops.core.policy import CapVerdict, cap_verdict, utc_day_start
-from aiops.core.ports import Notifier, NotifyError
-from aiops.core.redact import redact_payload
-from aiops.settings import Settings
-from aiops.storage.repositories import outbox
+from config.projects import ProjectConfig, recipients
+from core.models import Alert, AlertKind
+from core.policy import CapVerdict, cap_verdict, utc_day_start
+from core.ports import Notifier, NotifyError
+from core.redact import redact_payload
+from settings import Settings
+from storage.repositories import outbox
 
 # Nine retries over about 2.5 hours, the last three at the 30-minute cap
 MAX_ATTEMPTS = 10

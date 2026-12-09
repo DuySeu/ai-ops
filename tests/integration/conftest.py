@@ -11,10 +11,10 @@ from psycopg import sql
 from psycopg.conninfo import conninfo_to_dict, make_conninfo
 from psycopg_pool import AsyncConnectionPool
 
-from aiops.config.projects import ProjectConfig
-from aiops.settings import load_settings
-from aiops.storage.db import MIGRATIONS_DIR, apply_migrations, open_pool
-from aiops.storage.repositories.projects import upsert_projects
+from config.projects import ProjectConfig
+from settings import load_settings
+from storage.db import MIGRATIONS_DIR, apply_migrations, open_pool
+from storage.repositories.projects import upsert_projects
 
 HERE = Path(__file__).resolve().parent
 

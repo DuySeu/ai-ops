@@ -3,7 +3,7 @@ from __future__ import annotations
 from collections.abc import Sequence
 from typing import Any, Protocol
 
-from aiops.core.models import Alert, LogEvent
+from core.models import Alert, LogEvent
 
 
 # Raised by a Notifier when delivery fails

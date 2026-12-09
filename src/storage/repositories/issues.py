@@ -10,8 +10,8 @@ from psycopg import AsyncConnection
 from psycopg.rows import class_row
 from psycopg.types.json import Jsonb
 
-from aiops.core.models import LogEvent
-from aiops.storage.db import QUERIES_DIR, load_queries
+from core.models import LogEvent
+from storage.db import QUERIES_DIR, load_queries
 
 QUERIES = load_queries(QUERIES_DIR / "issues.sql")
 

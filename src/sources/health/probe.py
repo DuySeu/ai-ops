@@ -11,9 +11,9 @@ import httpx
 from psycopg import AsyncConnection
 from psycopg_pool import AsyncConnectionPool
 
-from aiops.config.projects import HealthCheckConfig, ProjectConfig
-from aiops.core.models import Alert, AlertKind
-from aiops.storage.repositories import health_state, outbox
+from config.projects import HealthCheckConfig, ProjectConfig
+from core.models import Alert, AlertKind
+from storage.repositories import health_state, outbox
 
 # Checked when a probe cannot connect: if this is unreachable too, the local network is down
 REFERENCE_URL = "https://api.fly.io"

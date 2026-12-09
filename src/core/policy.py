@@ -4,7 +4,7 @@ from datetime import UTC, datetime
 from enum import StrEnum
 from typing import Literal
 
-from aiops.core.models import AlertKind
+from core.models import AlertKind
 
 # Digests stop once the global count reaches this share of the global cap
 DIGEST_GLOBAL_SHARE = 0.9

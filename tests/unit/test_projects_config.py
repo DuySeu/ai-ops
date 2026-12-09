@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from aiops.config.projects import ConfigError, load_projects, recipients, route_app
+from config.projects import ConfigError, load_projects, recipients, route_app
 
 ENV = {"ALERT_RECIPIENTS_AI_TRIP_PLANNER": "a@gmail.com, b@gmail.com"}
 CHANNELS = {"gmail"}

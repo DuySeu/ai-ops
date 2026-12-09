@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from zoneinfo import ZoneInfo
 
-from aiops.core.ports import Notifier
-from aiops.notifiers.gmail.notifier import GmailNotifier
-from aiops.settings import Settings
+from core.ports import Notifier
+from notifiers.gmail.notifier import GmailNotifier
+from settings import Settings
 
 
 # Channel names a project yaml may use, configured or not

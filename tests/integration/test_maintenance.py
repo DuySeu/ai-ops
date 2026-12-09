@@ -5,10 +5,10 @@ from typing import Any
 
 from psycopg import AsyncConnection
 
-from aiops.config.projects import PolicyConfig
-from aiops.core.models import Level
-from aiops.maintenance import apply_retention, resolve_stale, run_digests
-from aiops.processing import ingest_events
+from config.projects import PolicyConfig
+from core.models import Level
+from maintenance import apply_retention, resolve_stale, run_digests
+from processing import ingest_events
 from tests.factories import make_event
 
 T0 = datetime(2026, 11, 30, tzinfo=UTC)

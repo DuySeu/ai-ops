@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from aiops.core.fingerprint import fingerprint, issue_title, normalize_message
+from core.fingerprint import fingerprint, issue_title, normalize_message
 from tests.factories import info_with, make_event
 
 

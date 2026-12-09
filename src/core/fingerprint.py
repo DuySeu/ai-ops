@@ -4,7 +4,7 @@ import hashlib
 import re
 from pathlib import PureWindowsPath
 
-from aiops.core.models import LogEvent
+from core.models import LogEvent
 
 UUID_RE = re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b", re.I)
 HEX_RE = re.compile(r"\b(?:0x)?(?=[0-9a-f]*[a-f])[0-9a-f]{8,}\b", re.I)

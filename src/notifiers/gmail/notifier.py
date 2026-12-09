@@ -9,9 +9,9 @@ from zoneinfo import ZoneInfo
 
 import aiosmtplib
 
-from aiops.core.models import Alert
-from aiops.core.ports import NotifyError
-from aiops.notifiers.gmail.render import render_email
+from core.models import Alert
+from core.ports import NotifyError
+from notifiers.gmail.render import render_email
 
 SMTP_HOST = "smtp.gmail.com"
 SMTP_PORT = 587

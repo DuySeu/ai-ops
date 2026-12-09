@@ -11,10 +11,10 @@ from dataclasses import replace
 from datetime import datetime
 from typing import Any
 
-from aiops.config.projects import ProjectConfig, route_app
-from aiops.core.models import ExceptionInfo, Level, LogEvent
-from aiops.core.traceback_parse import parse_python_traceback
-from aiops.sources.fly.client import FlyLogLine, parse_timestamp
+from config.projects import ProjectConfig, route_app
+from core.models import ExceptionInfo, Level, LogEvent
+from core.traceback_parse import parse_python_traceback
+from sources.fly.client import FlyLogLine, parse_timestamp
 
 MAX_RAW = 16_384
 # ponytail: exit codes are a heuristic for "planned stop"; if deploys produce others, add them here
